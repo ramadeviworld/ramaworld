@@ -29,5 +29,6 @@ Remote freelance and contract engagements. Part-time capacity of up to approxima
 
 ### Contact / profile
 Contra: https://contra.com/ramaofficial
+Email: ramadeviyofficial@gmail.com
 
 > Portfolio samples are clearly labelled as independent demonstrations. No client relationship, employment history, qualification, testimonial or production outcome is implied.
