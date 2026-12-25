@@ -1,0 +1,25 @@
+order_id,order_date,region,product,quantity,unit_price,status
+A1001,2026-11-01,South,Desk Lamp,2,24.50,Completed
+A1002,2026-11-01,West,Notebook Set,5,8.00,Completed
+A1003,2026-11-02,South,Monitor Stand,1,39.00,Completed
+A1004,2026-11-02,North,Desk Lamp,3,24.50,Pending
+A1005,2026-11-03,East,Notebook Set,10,8.00,Completed
+A1006,2026-11-03,West,Cable Organizer,4,6.25,Completed
+A1007,2026-11-04,South,Desk Lamp,1,24.50,Completed
+A1008,2026-11-04,North,Monitor Stand,2,39.00,Cancelled
+A1009,2026-11-05,East,Cable Organizer,7,6.25,Completed
+A1010,2026-11-05,West,Notebook Set,3,8.00,Completed
+A1011,2026-11-06,South,Monitor Stand,2,39.00,Completed
+A1012,2026-11-06,North,Desk Lamp,2,24.50,Completed
+A1013,2026-11-07,East,Notebook Set,4,8.00,Completed
+A1014,2026-11-07,West,Cable Organizer,6,6.25,Completed
+A1015,2026-11-08,South,Notebook Set,,8.00,Completed
+A1016,not-a-date,North,Desk Lamp,1,24.50,Completed
+A1017,2026-11-09,East,Monitor Stand,2,-39.00,Completed
+A1018,2026-11-09,West,Desk Lamp,2,24.50,Completed
+A1019,2026-11-10,South,Cable Organizer,3,6.25,Completed
+A1020,2026-11-10,East,Desk Lamp,1,24.50,Completed
+A1021,2026-11-11,North,Notebook Set,6,8.00,Completed
+A1022,2026-11-11,West,Monitor Stand,1,39.00,Completed
+A1023,2026-11-12,South,Desk Lamp,2,24.50,Completed
+A1023,2026-11-12,South,Desk Lamp,2,24.50,Completed
