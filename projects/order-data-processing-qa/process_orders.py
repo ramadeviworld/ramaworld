@@ -79,7 +79,7 @@ def process(source: Path, outdir: Path) -> dict:
             "status must be Completed, Pending or Cancelled"
         ]
     }
-    (outdir/"quality_report.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (outdir/"quality_report.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     report = [
         "# Order Data Processing — Independent Demonstration",
         "",
