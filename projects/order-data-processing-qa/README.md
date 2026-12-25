@@ -10,6 +10,7 @@ Requires Python 3.9+ and only the standard library.
 
 ```bash
 python process_orders.py --input sample_orders.csv --output-dir output
+python -m unittest test_process_orders.py
 ```
 
 ## Outputs
