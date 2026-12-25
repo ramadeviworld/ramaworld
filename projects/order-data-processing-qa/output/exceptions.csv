@@ -1,0 +1,5 @@
+source_row,order_id,issues
+16,A1015,invalid_quantity
+17,A1016,invalid_order_date
+18,A1017,unit_price_must_not_be_negative
+25,A1023,duplicate_order_id
