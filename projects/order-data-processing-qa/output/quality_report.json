@@ -1,0 +1,20 @@
+{
+  "source_rows": 24,
+  "accepted_rows": 20,
+  "exception_rows": 4,
+  "completed_orders": 18,
+  "completed_revenue_by_region": {
+    "East": "180.25",
+    "North": "97.00",
+    "South": "258.25",
+    "West": "214.50"
+  },
+  "validation_rules": [
+    "unique non-empty order ID",
+    "ISO date",
+    "positive integer quantity",
+    "non-negative decimal unit price",
+    "region and product required",
+    "status must be Completed, Pending or Cancelled"
+  ]
+}
